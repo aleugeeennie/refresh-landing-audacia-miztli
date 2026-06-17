@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Audacia Agentic AI automatiza flujos de trabajo con agentes autónomos integrados al ecosistema de aplicaciones de tu organización." />
+  <title>Audacia Cloud | Agentic AI para automatización operativa</title>
+  <link href="https://db.onlinewebfonts.com/c/04e6981992c0e2e7642af2074ebe3901?family=Helvetica+Now+Display+Bold" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..700,0..1,-50..200" rel="stylesheet" />
+  <script data-theme-preload>document.documentElement.dataset.theme = "dark";</script>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="shortcut icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="progress-bar" aria-hidden="true"><span></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-pill" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Audacia Cloud inicio">
+        <span class="brand-logo-wrap"><img class="brand-logo" src="assets/logo-audacia.svg" alt="Audacia Cloud" /></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#planes">Planes</a>
+        <a href="#casos">Casos</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="#formulario">Agendar demo <span aria-hidden="true">→</span></a>
+        <a class="btn btn-login" href="#formulario">Contacto</a>
+</div>
+
+      <button class="nav-toggle" type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-backdrop" type="button" aria-label="Cerrar menú"></button>
+    <aside class="mobile-sheet" aria-label="Menú móvil">
+      <div class="mobile-sheet-head">
+        <a class="brand" href="#inicio" aria-label="Audacia Cloud inicio móvil">
+          <span class="brand-logo-wrap"><img class="brand-logo" src="assets/logo-audacia.svg" alt="Audacia Cloud" /></span>
+        </a>
+        <button class="mobile-close" type="button" aria-label="Cerrar menú"><span></span><span></span></button>
+      </div>
+      <div class="mobile-divider"></div>
+      <div class="mobile-links">
+        <a href="#servicios" style="--i:0">Servicios</a>
+        <a href="#planes" style="--i:1">Planes</a>
+        <a href="#casos" style="--i:2">Casos de uso</a>
+        <a href="#seguridad" style="--i:3">Seguridad</a>
+        <a href="#faq" style="--i:4">FAQ</a>
+      </div>
+<div class="mobile-cta-group">
+        <a class="btn btn-primary full" href="#formulario">Agendar demo <span aria-hidden="true">→</span></a>
+        <a class="btn btn-login full" href="#formulario">Hablar con especialista</a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero hero-animated section-dark" id="inicio">
+      <video class="hero-video-bg" autoplay muted loop playsinline poster="assets/hero-img.webp" aria-hidden="true">
+        <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260606_131516_eca35265-ea66-4fbd-8d52-22aae6e1a503.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-video-overlay" aria-hidden="true"></div>
+      <canvas class="particles-canvas" data-particles="hero" aria-hidden="true"></canvas>
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+
+      <div class="container hero-stack">
+        <div class="hero-copy hero-copy-centered">
+          <div class="kicker fade-up">Agentic AI · Control operativo con evidencia</div>
+          <h1 class="split-title hero-title hero-title-icons">
+            <span class="line-wrap"><span class="line">Automatiza <svg class="hero-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7z"/></svg> flujos críticos</span></span>
+            <span class="line-wrap"><span class="line">con agentes <svg class="hero-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 5.2v5.9c0 5.1 3.2 9.7 7.5 10.9 4.3-1.2 7.5-5.8 7.5-10.9V5.2L12 2zm0 4.2 4.2 1.8v3.2c0 3.3-1.8 6.5-4.2 7.6-2.4-1.1-4.2-4.3-4.2-7.6V8L12 6.2z"/></svg> de IA.</span></span>
+          </h1>
+          <p class="hero-subtitle fade-up delay-1">
+            Una capa independiente para conectar tus aplicaciones, ejecutar procesos y generar evidencia operativa en cobranza, facturación, RH, marketing, legal, compras, ventas, TI y mesa de ayuda.
+          </p>
+
+          <div class="hero-actions hero-actions-centered fade-up delay-2">
+            <a class="btn btn-primary btn-lg hero-pill" href="#formulario">
+              Agendar demo
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1.2 5.8 4 4a1 1 0 0 1 0 1.4l-4 4-1.4-1.4 2.3-2.3H7v-2h7.1l-2.3-2.3 1.4-1.4z"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#servicios">Ver casos de uso</a>
+          </div>
+
+          <div class="trust-row trust-row-centered fade-up delay-3" aria-label="Beneficios de confianza">
+            <span>Sin comprar más software</span>
+            <span>Integración agnóstica</span>
+            <span>Guardrails monitoreados</span>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap hero-visual-stage fade-up delay-3" id="heroTilt" aria-label="Animación del dashboard Audacia">
+          <div class="dashboard-orbit" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+
+          <article class="dashboard-card audacia-dashboard-shell">
+            <div class="dashboard-browserbar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">audacia.cloud / workflows / control-layer</div>
+              <div class="browser-live">Live</div>
+            </div>
+
+            <div class="dashboard-hero-frame">
+              <img class="dashboard-screenshot" src="assets/hero-img.webp" alt="Dashboard Audacia para construir workflows de inteligencia artificial" loading="eager" />
+              <div class="dashboard-reflection" aria-hidden="true"></div>
+              <div class="dashboard-scan" aria-hidden="true"></div>
+            </div>
+
+            <div class="dashboard-command-panel" aria-hidden="true">
+              <small>AI Agent</small>
+              <strong>Validando flujo operativo</strong>
+              <div class="typing-line"><i></i></div>
+            </div>
+
+            <div class="workflow-pills" aria-hidden="true">
+              <span class="active">Cobranza</span>
+              <span>Contratos</span>
+              <span>Facturación</span>
+              <span>SLAs</span>
+            </div>
+          </article>
+
+          <div class="floating-card floating-card-a">
+            <strong>100%</strong>
+            <span>Exactitud en entrega</span>
+          </div>
+          <div class="floating-card floating-card-b">
+            <strong>+50h</strong>
+            <span>Ahorro operativo</span>
+          </div>
+          <div class="floating-card floating-card-c">
+            <strong>24/7</strong>
+            <span>Monitoreo activo</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#marquee" aria-label="Bajar a la siguiente sección">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-section" id="marquee" aria-label="Diferenciadores clave">
+      <div class="marquee marquee-left">
+        <div class="marquee-track">
+          <span>Automatización de cobranza</span>
+          <span>Validación contractual</span>
+          <span>Auditoría continua</span>
+          <span>Guardrails monitoreados</span>
+          <span>Integraciones ilimitadas</span>
+          <span>RAG y bóvedas de secretos</span>
+          <span>Automatización de cobranza</span>
+          <span>Validación contractual</span>
+          <span>Auditoría continua</span>
+          <span>Guardrails monitoreados</span>
+          <span>Integraciones ilimitadas</span>
+          <span>RAG y bóvedas de secretos</span>
+        </div>
+      </div>
+      <div class="marquee marquee-right">
+        <div class="marquee-track">
+          <span>Finanzas</span>
+          <span>RH</span>
+          <span>Legal</span>
+          <span>Ventas</span>
+          <span>Compras</span>
+          <span>TI</span>
+          <span>Mesa de ayuda</span>
+          <span>Marketing</span>
+          <span>Finanzas</span>
+          <span>RH</span>
+          <span>Legal</span>
+          <span>Ventas</span>
+          <span>Compras</span>
+          <span>TI</span>
+          <span>Mesa de ayuda</span>
+          <span>Marketing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section section-soft" id="stats">
+      <canvas class="particles-canvas" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="stats-head">
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Agentes autónomos</span></span>
+            <span class="line-wrap"><span class="line">por cada área crítica.</span></span>
+          </h2>
+          <p class="fade-up delay-1">
+            Cobranza, facturación, RH, servicio, marketing, legal, compras y ventas operando con monitoreo activo y ejecución automática.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card reveal">
+            <strong><span class="counter" data-count="100" data-suffix="%">0</span></strong>
+            <p>De exactitud en entrega de resultados.</p>
+          </article>
+          <article class="stat-card reveal">
+            <strong><span class="counter" data-count="50" data-prefix="+" data-suffix="hrs">0</span></strong>
+            <p>Ahorradas para tu empresa al automatizar flujos repetitivos.</p>
+          </article>
+          <article class="stat-card reveal">
+            <strong><span class="counter" data-count="100" data-prefix="+">0</span></strong>
+            <p>Procesos automatizados con trazabilidad y evidencia.</p>
+          </article>
+          <article class="stat-card reveal">
+            <strong><span class="counter" data-count="24" data-suffix="/7">0</span></strong>
+            <p>Monitoreo activo para detectar riesgos antes de que escalen.</p>
+          </article>
+        </div>
+
+        <div class="logo-strip reveal" aria-label="Logos de referencia">
+          <img class="logocliente" src="assets/brand1.webp" alt="Logo cliente 1" />
+          <img class="logocliente" src="assets/brand2.webp" alt="Logo cliente 2" />
+          <img class="logocliente" src="assets/brand3.webp" alt="Logo cliente 3" />
+          <img class="logocliente" src="assets/brand4.webp" alt="Logo cliente 4" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA / CONTEXTO -->
+    <section class="problem-section" id="contexto">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container split-layout">
+        <div>
+          <div class="kicker fade-up">El contexto</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">No necesitas</span></span>
+            <span class="line-wrap"><span class="line">otro dashboard.</span></span>
+          </h2>
+          <p class="section-lead fade-up delay-1">
+            Si hoy dependes de reportes de proveedores, muestreo manual y herramientas aisladas, tu operación se mueve con evidencia incompleta.
+          </p>
+          <svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- BACKGROUND CARD -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="420">
+      <stop stop-color="#14121C"/>
+      <stop offset="1" stop-color="#0B0A10"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF3D9A"/>
+      <stop offset="1" stop-color="#7C4DFF"/>
+    </linearGradient>
+
+    <filter id="blurGlow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+  </defs>
+
+  <!-- Card base -->
+  <rect x="10" y="10" width="880" height="400" rx="24" fill="url(#bg)" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- HEADER -->
+  <text x="40" y="55" fill="#FF3D9A" font-size="14" font-family="Inter, sans-serif" letter-spacing="2">
+    INSIGHT OPERATIVO
+  </text>
+
+  <!-- CHART AREA FRAME -->
+  <rect x="40" y="80" width="820" height="180" rx="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+
+  <!-- FLOW PATH -->
+  <path d="M70 150 C 220 120, 320 190, 450 140 C 600 90, 700 170, 830 120"
+        stroke="rgba(255,255,255,0.55)"
+        stroke-width="2.5"
+        fill="none"/>
+
+  <!-- NODES -->
+  <circle cx="70" cy="150" r="5" fill="white"/>
+  <circle cx="450" cy="140" r="7" fill="#FF3D9A" filter="url(#blurGlow)"/>
+  <circle cx="830" cy="120" r="6" fill="white"/>
+
+  <!-- WARNING RING -->
+  <circle cx="450" cy="140" r="16" stroke="#FF3D9A" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- EXECUTION BARS -->
+  <g transform="translate(70, 210)">
+    <rect x="0" y="0" width="140" height="70" rx="18" fill="url(#accent)" opacity="0.9"/>
+    <rect x="190" y="-20" width="160" height="90" rx="22" fill="url(#accent)" opacity="0.75"/>
+    <rect x="400" y="10" width="150" height="60" rx="18" fill="url(#accent)" opacity="0.6"/>
+    <rect x="600" y="-5" width="160" height="75" rx="20" fill="url(#accent)" opacity="0.85"/>
+  </g>
+
+  <!-- COPY -->
+  <text x="40" y="340" fill="white" font-size="18" font-family="Inter, sans-serif" opacity="0.95">
+    El cuello de botella no siempre está en el sistema.
+  </text>
+
+  <text x="40" y="370" fill="rgba(255,255,255,0.75)" font-size="16" font-family="Inter, sans-serif">
+    Está en la falta de ejecución, seguimiento y evidencia confiable.
+  </text>
+
+</svg>
+
+        <div class="problem-card reveal">
+          <div class="risk-meter">
+            <span>Riesgo operativo</span>
+            <strong>Detectado antes de escalar</strong>
+            <div class="meter"><i></i></div>
+          </div>
+          <ul class="check-list">
+            <li>Auditoría continua del flujo de efectivo.</li>
+            <li>Validación contractual automática.</li>
+            <li>Supervisión activa del pipeline.</li>
+            <li>Evidencia lista para comité o renegociación.</li>
+          </ul>
+          <a class="btn btn-dark" href="#formulario">Identificar mi caso de uso</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- METODOLOGÍA -->
+    <section class="method-section section-dark" id="metodologia">
+      <canvas class="particles-canvas" data-particles="method" aria-hidden="true"></canvas>
+      <div class="container split-layout reverse">
+        <div class="method-visual reveal">
+          <img src="assets/agentic-img.webp" alt="Interfaz de agente autónomo para procesamiento de documentos" loading="lazy" />
+          <div class="method-overlay">
+            <span>Workflow auditado</span>
+            <strong>De input disperso a evidencia accionable.</strong>
+          </div>
+        </div>
+
+        <div>
+          <div class="kicker fade-up">Cómo funciona</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Una capa segura</span></span>
+            <span class="line-wrap"><span class="line">sobre tu ecosistema actual.</span></span>
+          </h2>
+          <div class="steps">
+            <article class="step-card fade-up delay-1">
+              <span>01</span>
+              <div>
+                <h3>Mapeo del flujo</h3>
+                <p>Identificamos el proceso, sus reglas, datos, responsables y puntos críticos.</p>
+              </div>
+            </article>
+            <article class="step-card fade-up delay-2">
+              <span>02</span>
+              <div>
+                <h3>Integración agnóstica</h3>
+                <p>Conectamos aplicaciones, datos y repositorios sin imponer una suite nueva.</p>
+              </div>
+            </article>
+            <article class="step-card fade-up delay-3">
+              <span>03</span>
+              <div>
+                <h3>Agentes con guardrails</h3>
+                <p>Los agentes ejecutan, monitorean y dejan trazabilidad verificable.</p>
+              </div>
+            </article>
+            <article class="step-card fade-up delay-4">
+              <span>04</span>
+              <div>
+                <h3>Optimización continua</h3>
+                <p>Se miden desviaciones, tiempos y resultados para mejorar el flujo.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services-section" id="servicios">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="section-header centered">
+          <div class="kicker fade-up">Casos de uso</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Automatización que entiende</span></span>
+            <span class="line-wrap"><span class="line">la operación, no solo la tarea.</span></span>
+          </h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card featured reveal">
+            <div class="card-icon" aria-hidden="true"><span class="material-symbols-rounded">finance_mode</span></div>
+            <span>Finanzas</span>
+            <h3>Cobranza y facturación bajo auditoría continua.</h3>
+            <p>Audita vencimientos, cruza contratos, ventas y emisión fiscal para detectar desviaciones antes de que se conviertan en pérdidas.</p>
+            <small>Control financiero con evidencia continua</small>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-icon" aria-hidden="true"><span class="material-symbols-rounded">badge</span></div>
+            <span>RH</span>
+            <h3>Control interno auditable.</h3>
+            <p>Supervisa aprobaciones, movimientos e incidencias contra políticas internas.</p>
+            <small>Trazabilidad verificable</small>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-icon" aria-hidden="true"><span class="material-symbols-rounded">support_agent</span></div>
+            <span>Mesa de servicio</span>
+            <h3>Verificación continua de SLA.</h3>
+            <p>Contrasta acuerdos de servicio contra desempeño real y detecta incumplimientos.</p>
+            <small>Listo para comité</small>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-icon" aria-hidden="true"><span class="material-symbols-rounded">auto_awesome</span></div>
+            <span>Marketing</span>
+            <h3>Auditoría del ingreso potencial.</h3>
+            <p>Analiza generación, asignación y seguimiento comercial para reducir oportunidades perdidas.</p>
+            <small>Pipeline accionable</small>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-icon" aria-hidden="true"><span class="material-symbols-rounded">gavel</span></div>
+            <span>Legal</span>
+            <h3>Vigilancia contractual activa.</h3>
+            <p>Monitorea versiones, vencimientos y obligaciones críticas en tiempo real.</p>
+            <small>Riesgo jurídico reducido</small>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-icon" aria-hidden="true"><span class="material-symbols-rounded">inventory_2</span></div>
+            <span>Compras y ventas</span>
+            <h3>Control preventivo del gasto y pipeline.</h3>
+            <p>Supervisa aprobaciones, ejecución presupuestal y avance comercial real.</p>
+            <small>Ingresos predecibles</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURIDAD / VALUE PROP -->
+    <section class="security-section section-soft" id="seguridad">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="section-header infra-header">
+          <div class="infra-title-copy">
+            <div class="kicker fade-up">Infraestructura</div>
+            <h2 class="split-title">
+              <span class="line-wrap"><span class="line">IA robusta que cumple</span></span>
+              <span class="line-wrap"><span class="line">con estándares de IT.</span></span>
+            </h2>
+            <p class="section-lead fade-up delay-1">Despliega agentes de IA sin comprometer la seguridad de tu centro de datos.</p>
+          </div>
+          <figure class="infra-title-media reveal">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85" onerror="this.onerror=null;this.src='assets/proteccion-img.webp';" alt="Panel de monitoreo de infraestructura tecnológica empresarial" loading="lazy" />
+          </figure>
+        </div>
+
+        <div class="security-grid">
+          <article class="security-card reveal security-figure">
+            <img src="https://images.pexels.com/photos/6804612/pexels-photo-6804612.jpeg" onerror="this.onerror=null;this.src='assets/proteccion-img.webp';" alt="Infraestructura tecnológica segura y servidores empresariales" loading="lazy" />
+          </article>
+          <article class="security-card text-card reveal with-illustration">
+            <div class="security-inline-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85" alt="Conexión privada de infraestructura cloud" loading="lazy" onerror="this.style.display='none';" />
+            </div>
+            <h3>Conexión VPN privada</h3>
+            <p>Conexión VPN privada y servidor MCP dedicado para mantener control sobre datos y ejecución.</p>
+          </article>
+          <article class="security-card text-card reveal with-illustration">
+            <div class="security-inline-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Arquitectura tecnológica conectada" loading="lazy" onerror="this.style.display='none';" />
+            </div>
+            <h3>Arquitectura agnóstica</h3>
+            <p>Elige el LLM ideal para cada flujo: Claude, Gemini, OpenAI, Llama, Perplexity o Groq.</p>
+          </article>
+          <article class="security-card text-card reveal with-illustration">
+            <div class="security-inline-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85" alt="Red global de infraestructura escalable" loading="lazy" onerror="this.style.display='none';" />
+            </div>
+            <h3>Despliegue escalable</h3>
+            <p>Implementación en tu servidor o en la nube de Audacia con control de acceso RBAC y SSO.</p>
+          </article>
+        </div>
+
+        <div class="comparison reveal">
+          <div class="comparison-col muted">
+            <span>Proveedor estándar</span>
+            <p>Reportes aislados, revisiones manuales, baja trazabilidad y dependencia de una sola herramienta.</p>
+          </div>
+          <div class="comparison-col accent">
+            <span>Audacia Agentic AI</span>
+            <p>Capa independiente, segura y auditable para ejecutar procesos sobre tu ecosistema actual.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="plans-section" id="planes">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="section-header centered">
+          <div class="kicker fade-up">Planes</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Automatiza tu operación</span></span>
+            <span class="line-wrap"><span class="line">sin comprar más software.</span></span>
+          </h2>
+          <p class="section-lead fade-up delay-1">
+            Audacia Agentic AI integra tus aplicaciones con una capa de automatización agnóstica, segura y escalable impulsada por IA.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <span class="plan-label">Plan Entry</span>
+            <h3>$15,000<span>/MXN mes</span></h3>
+            <p>Ideal para iniciar con automatizaciones prioritarias.</p>
+            <ul>
+              <li>50 automatizaciones</li>
+              <li>50 ejecuciones concurrentes</li>
+              <li>Orquestación y monitorización</li>
+              <li>Integraciones ilimitadas</li>
+              <li>1M créditos</li>
+              <li>Soporte estándar</li>
+            </ul>
+            <a class="btn btn-primary" href="#formulario">Agendar llamada</a>
+          </article>
+
+          <article class="price-card highlighted reveal">
+            <span class="popular">Más solicitado</span>
+            <span class="plan-label">Plan Growth</span>
+            <h3>$23,000<span>/MXN mes</span></h3>
+            <p>Para equipos que necesitan escalar control y ejecución.</p>
+            <ul>
+              <li>100 automatizaciones</li>
+              <li>100 ejecuciones concurrentes</li>
+              <li>Razonamiento con múltiples LLMs</li>
+              <li>Bóvedas y base de conocimiento RAG</li>
+              <li>3M créditos</li>
+              <li>SSO y RBAC</li>
+            </ul>
+            <a class="btn btn-primary" href="#formulario">Agendar llamada</a>
+          </article>
+
+          <article class="price-card reveal">
+            <span class="plan-label">Plan Scalable</span>
+            <h3>$36,000<span>/MXN mes</span></h3>
+            <p>Para operaciones con alto volumen y necesidades premium.</p>
+            <ul>
+              <li>200 automatizaciones</li>
+              <li>200 ejecuciones concurrentes</li>
+              <li>Repositorios de información RAG</li>
+              <li>Seguridad SOC 2, HIPAA y CASSA Tier 3</li>
+              <li>5M créditos</li>
+              <li>Soporte premium</li>
+            </ul>
+            <a class="btn btn-primary" href="#formulario">Hablar con un especialista</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL WIDTH BREAK -->
+    <section class="impact-section section-dark" id="casos">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="impact-bg" aria-hidden="true"></div>
+      <div class="container impact-content">
+        <span class="kicker fade-up">Valor inmediato</span>
+        <h2 class="split-title">
+          <span class="line-wrap"><span class="line">De inflexibilidad operativa</span></span>
+          <span class="line-wrap"><span class="line">a ejecución con evidencia.</span></span>
+        </h2>
+        <p class="fade-up delay-1">
+          Audacia crea una capa independiente y segura para automatizar de forma sostenible tu operación con mecanismos de auditoría sobre las versiones ejecutadas.
+        </p>
+        <div class="giant-stat fade-up delay-2"><span class="counter" data-count="5" data-suffix="M">0</span><small>créditos disponibles en el plan escalable</small></div>
+        <a class="btn btn-primary btn-lg fade-up delay-3" href="#formulario">Construir mi caso de uso</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonials-section" id="testimonios">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="section-header centered">
+          <div class="kicker fade-up">Evidencia validada</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Cuando la operación habla,</span></span>
+            <span class="line-wrap"><span class="line">el dashboard deja de adivinar.</span></span>
+          </h2>
+          <p class="section-lead fade-up delay-1">
+            Testimonios con enfoque en visibilidad, trazabilidad y velocidad de implementación.
+          </p>
+        </div>
+      </div>
+
+      <div class="testimonial-marquee top" aria-label="Carrusel superior de testimonios">
+        <div class="testimonial-track">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Antes tomábamos decisiones con intuición. Ahora cada movimiento tiene evidencia detrás.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto de Manuel N." />
+              <div><strong>Manuel N.</strong><span>CEO · Empresa confidencial</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Implementarlo fue más rápido de lo esperado. Hoy tenemos visibilidad real de la operación.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Foto de Ricardo L." />
+              <div><strong>Ricardo L.</strong><span>Director de Operaciones · Logística</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>No es otro dashboard. Es control real y trazabilidad completa para decisiones críticas.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/women/48.jpg" alt="Foto de Paola G." />
+              <div><strong>Paola G.</strong><span>Directora General · Servicios B2B</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Nos ayudó a detectar desviaciones antes de que fueran pérdidas. Eso cambió la conversación del comité.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Foto de Andrea R." />
+              <div><strong>Andrea R.</strong><span>CFO · Manufactura</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>La integración con nuestros sistemas fue limpia y sin fricción operativa.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/men/15.jpg" alt="Foto de Daniel C." />
+              <div><strong>Daniel C.</strong><span>Head of IT · Retail</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>La evidencia lista para comité nos ahorró semanas de validaciones manuales.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Foto de Sofía P." />
+              <div><strong>Sofía P.</strong><span>Finance Director · Healthcare</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Ahora podemos detectar incumplimientos con contexto, no solo con alertas vacías.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/men/68.jpg" alt="Foto de Hugo A." />
+              <div><strong>Hugo A.</strong><span>VP Compliance · Corporativo</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Audacia nos dio una capa de control que el ERP nunca había resuelto.</p>
+            <div class="person">
+              <img src="https://randomuser.me/api/portraits/women/27.jpg" alt="Foto de Elena M." />
+              <div><strong>Elena M.</strong><span>COO · Distribución</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="testimonial-marquee bottom" aria-label="Carrusel inferior de testimonios">
+        <div class="testimonial-track">
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>La capa de auditoría nos dio claridad sin reemplazar herramientas existentes.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Foto de Jorge L." /><div><strong>Jorge L.</strong><span>VP Tecnología · Retail</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Por fin podemos ver el cumplimiento real de SLA sin esperar reportes manuales.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/women/41.jpg" alt="Foto de Mariana R." /><div><strong>Mariana R.</strong><span>Service Manager · TI</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>La gestión de contratos dejó de depender de seguimiento disperso.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/women/50.jpg" alt="Foto de Sofía V." /><div><strong>Sofía V.</strong><span>Legal Lead · Corporativo</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>El acompañamiento fue clave para ordenar procesos antes de automatizarlos.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/men/63.jpg" alt="Foto de Héctor P." /><div><strong>Héctor P.</strong><span>COO · Construcción</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>El área de cobranza dejó de correr detrás de reportes y empezó a ejecutar con certeza.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/women/6.jpg" alt="Foto de Laura T." /><div><strong>Laura T.</strong><span>Revenue Lead · SaaS B2B</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Con trazabilidad completa, la conversación con dirección cambió por completo.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/men/5.jpg" alt="Foto de Mauricio B." /><div><strong>Mauricio B.</strong><span>Controller · Food Service</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>La visibilidad del pipeline y las aprobaciones ahora sí está conectada al negocio.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/women/70.jpg" alt="Foto de Teresa I." /><div><strong>Teresa I.</strong><span>Commercial Director · Industrial</span></div></div>
+          </article>
+          <article class="testimonial-card compact">
+            <div class="stars" aria-label="5 estrellas">★★★★★</div>
+            <p>Nos permitió priorizar riesgos críticos sin sumar más fricción a los equipos.</p>
+            <div class="person"><img src="https://randomuser.me/api/portraits/men/81.jpg" alt="Foto de Iván O." /><div><strong>Iván O.</strong><span>Risk Manager · Financiero</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section section-soft" id="faq">
+      <canvas class="particles-canvas section-particles" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container faq-grid">
+        <div>
+          <div class="kicker fade-up">FAQ</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Preguntas</span></span>
+            <span class="line-wrap"><span class="line">frecuentes.</span></span>
+          </h2>
+          <p class="section-lead fade-up delay-1">Respuestas directas para evaluar si Audacia Agentic AI encaja con tu operación.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item active reveal">
+            <button type="button" aria-expanded="true">
+              <span>¿Qué es Audacia Agentic AI (A3I)?</span><i aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel">
+              <p>Es un servicio de automatización de flujos determinísticos con inteligencia artificial y orquestación de agentes autónomos para optimizar procesos en sectores como manufactura, minería, logística, aduanas, retail, salud, financiero y corporativos con más de 200 colaboradores.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              <span>¿Cuánto tiempo toma implementar Audacia?</span><i aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel">
+              <p>Dependiendo del proceso, puede implementarse en horas o semanas. La ventaja es evitar ciclos largos de revisión y avanzar con automatizaciones confiables, medibles y ajustables.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              <span>¿Es compatible con mis sistemas actuales?</span><i aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel">
+              <p>Sí. A3I funciona como una capa independiente sobre el ecosistema de aplicaciones de tu organización, por lo que no depende de una suite específica.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              <span>¿Qué áreas puedo automatizar primero?</span><i aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel">
+              <p>Las áreas más comunes son finanzas, cobranza, facturación, ventas, marketing, legal, RH, compras, mesa de servicio, infraestructura y seguridad TI.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              <span>¿Cómo manejan seguridad y confidencialidad?</span><i aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel">
+              <p>La arquitectura contempla conexión privada, servidor MCP dedicado, control de acceso RBAC, Single Sign On, guardrails monitoreados y despliegue escalable en servidor propio o nube de Audacia.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              <span>¿Debo cambiar mis herramientas actuales?</span><i aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel">
+              <p>No. La propuesta es automatizar sobre tus herramientas existentes, integrando datos, flujos y reglas de negocio sin obligarte a reemplazar tu stack.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONVERSION BANNER -->
+    <section class="conversion-banner section-dark">
+      <canvas class="particles-canvas" data-particles="form" aria-hidden="true"></canvas>
+      <div class="container conversion-card reveal">
+        <div>
+          <span class="kicker">Siguiente paso</span>
+          <h2>Automatiza algún proceso crítico de tu operación.</h2>
+          <p>Minimiza tiempos y costos con ayuda de agentes autónomos conectados a tu ecosistema actual.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="#formulario">Agenda una llamada</a>
+      </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="form-section" id="formulario">
+      <canvas class="particles-canvas section-particles" data-particles="form" aria-hidden="true"></canvas>
+      <div class="container form-grid">
+        <div>
+          <div class="kicker fade-up">Diagnóstico inicial</div>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Construyamos tu</span></span>
+            <span class="line-wrap"><span class="line">resultado operativo ideal.</span></span>
+          </h2>
+          <p class="section-lead fade-up delay-1">
+            Cuéntanos qué área quieres automatizar y te ayudamos a identificar el flujo con mayor impacto.
+          </p>
+
+          <div class="contact-proof fade-up delay-2">
+            <span>✓ Asesoría personalizada</span>
+            <span>✓ Información confidencial</span>
+            <span>✓ Respuesta rápida</span>
+          </div>
+        </div>
+
+        <form class="lead-form reveal" id="leadForm" novalidate>
+          <div class="form-row">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" placeholder="Tu nombre completo" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Correo empresarial</label>
+            <input id="email" name="email" type="email" placeholder="nombre@empresa.com" required />
+            <small>No se permiten Gmail, Hotmail, Outlook, Yahoo, iCloud, etc.</small>
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Teléfono / WhatsApp</label>
+            <input id="phone" name="phone" type="tel" placeholder="+52 55 0000 0000" required />
+          </div>
+
+          <div class="form-row">
+            <label for="area">¿Qué área te gustaría automatizar?</label>
+            <select id="area" name="area" required>
+              <option value="">Elige una opción</option>
+              <option>Finanzas y Cobranza</option>
+              <option>Ventas y Marketing</option>
+              <option>Legal y Recursos Humanos</option>
+              <option>Infraestructura y Seguridad TI</option>
+              <option>Mesa de servicio</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="sector">¿En qué sector opera tu empresa?</label>
+            <select id="sector" name="sector" required>
+              <option value="">Elige una opción</option>
+              <option>Comercio y restaurantes</option>
+              <option>Finanzas, contabilidad y legal</option>
+              <option>Automotriz</option>
+              <option>Salud y educación</option>
+              <option>Industria, logística y construcción</option>
+              <option>Otro sector</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="budget">¿Cuál es tu presupuesto de inversión?</label>
+            <select id="budget" name="budget" required>
+              <option value="">Elige una opción</option>
+              <option>Plan Entry $15,000 / MXN por mes</option>
+              <option>Plan Growth $23,000 / MXN por mes</option>
+              <option>Plan Scalable $36,000 / MXN por mes</option>
+              <option>Necesito asesoría para definirlo</option>
+            </select>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" name="privacy" required />
+            <span>Al enviar acepto que he leído el aviso de privacidad y autorizo ser contactado por Audacia Cloud.</span>
+          </label>
+
+          <button class="btn btn-primary btn-lg full" type="submit">Enviar solicitud <span aria-hidden="true">→</span></button>
+          <p class="form-note">Sin compromiso · Información confidencial · Agenda una llamada de diagnóstico</p>
+          <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer section-dark">
+    <canvas class="particles-canvas" data-particles="footer" aria-hidden="true"></canvas>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#inicio">
+          <span class="brand-logo-wrap"><img class="brand-logo" src="assets/logo-audacia.svg" alt="Audacia Cloud" /></span>
+        </a>
+        <p>Servicio de automatización de flujos de trabajo con ayuda de inteligencia artificial y agentes autónomos.</p>
+      </div>
+
+      <div>
+        <h3>Sitemap</h3>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#planes">Planes</a>
+        <a href="#testimonios">Casos de éxito</a>
+        <a href="#formulario">Contacto</a>
+      </div>
+
+    
+
+      <div>
+        <h3>Legal</h3>
+        <a href="https://audacia.cloud/aviso-de-privacidad/" target="_blank" rel="noopener">Aviso de privacidad</a>
+        <a href="#formulario">Términos de contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <section class="post-footer-credit" aria-label="Créditos y derechos">
+    <div class="container post-footer-inner">
+      <p>© 2026 Audacia Cloud | Todos los derechos reservados.</p>
+      <p>Desarrollado por: <a href="http://dinametra.com/" target="_blank" rel="noopener">Dinametra.com</a></p>
+    </div>
+  </section>
+
+  <a class="floating-cta" href="#formulario" aria-label="Agendar llamada">Agendar llamada <span>→</span></a>
+
+  <!-- THANK YOU OVERLAY -->
+  <div class="thankyou-overlay" id="thankyouOverlay" aria-hidden="true">
+    <div class="thankyou-modal" role="dialog" aria-modal="true" aria-labelledby="thankTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Cerrar modal">×</button>
+      <div class="check-badge" aria-hidden="true">✓</div>
+      <h2 id="thankTitle">Solicitud recibida</h2>
+      <p>Gracias. El equipo de Audacia Cloud revisará tu caso y te contactará para agendar una llamada de diagnóstico.</p>
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="gracias.html">Ver página de gracias</a>
+        <button class="btn btn-ghost" id="modalBack" type="button">Seguir navegando</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
